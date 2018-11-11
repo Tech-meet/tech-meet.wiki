@@ -3,6 +3,7 @@ Welcome to the tech-meet wiki!
 ## Goals
 
 * Better than Meetup, but not full feature parity
+  * Free
   * Faster
   * Rich text
 * Focused?
